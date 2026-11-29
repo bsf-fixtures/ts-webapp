@@ -6,7 +6,17 @@
     "hardening": 2.3198,
     "product_work": 5.7108
   },
-  "inflight": [],
+  "inflight": [
+    {
+      "key": "46285519064-1-score",
+      "pipeline": "definition",
+      "role": "scorer",
+      "model": "claude-haiku-5-5",
+      "agent_ceiling_usd": 1.83,
+      "detection_ceiling_usd": 0.83,
+      "started_at": "2026-11-29T16:43:58.045Z"
+    }
+  ],
   "settled": [
     "44961477010-1-score",
     "44964072907-1-score",
@@ -30,5 +40,5 @@
     "46044883696-1-score",
     "46166084414-1-score"
   ],
-  "updated_at": "2026-11-28T16:42:09.690Z"
+  "updated_at": "2026-11-29T16:43:58.045Z"
 }
