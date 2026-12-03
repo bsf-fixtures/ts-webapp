@@ -4,7 +4,17 @@
   "spent_usd": {
     "definition": 0.0915
   },
-  "inflight": [],
+  "inflight": [
+    {
+      "key": "47079785709-1-score",
+      "pipeline": "definition",
+      "role": "scorer",
+      "model": "claude-haiku-5-5",
+      "agent_ceiling_usd": 1.83,
+      "detection_ceiling_usd": 0.83,
+      "started_at": "2026-12-03T09:50:35.744Z"
+    }
+  ],
   "settled": [
     "44961477010-1-score",
     "44964072907-1-score",
@@ -30,5 +40,5 @@
     "46285519064-1-score",
     "46816736196-1-score"
   ],
-  "updated_at": "2026-12-02T05:28:36.773Z"
+  "updated_at": "2026-12-03T09:50:35.744Z"
 }
