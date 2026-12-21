@@ -1,6 +1,6 @@
 {
   "schema": "ledger/1",
-  "updated_at": "2026-12-20T14:07:37.677Z",
+  "updated_at": "2026-12-21T16:30:01.245Z",
   "open": [
     {
       "work_item": "wi_01M7XDQPVRKWQTQR8C24VB0HJD",
@@ -162,13 +162,6 @@
     }
   ],
   "recent": [
-    {
-      "work_item": "wi_01M7XHGA7F5CNWC3BD3BSP0WYW",
-      "status": "merged",
-      "merged_at": "2026-11-21T15:43:37.706Z",
-      "fingerprint": "sha256:da3a2ef8b0a410e85e4ecf60ab72999ad4697d60df6a11cf343882eed7389b41",
-      "pr": 19
-    },
     {
       "work_item": "wi_01M7ZH6KHS5KWNZM9HM52RD1MC",
       "status": "rejected",
