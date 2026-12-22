@@ -1,35 +1,22 @@
 {
   "schema": "index/1",
-  "updated_at": "2026-12-21T16:30:01.245Z",
+  "updated_at": "2026-12-22T14:44:42.440Z",
   "factory": {
     "runner": "0.1.0 source",
     "harness": "claude-code"
   },
   "metrics": {
     "window_days": 30,
-    "runs": 7,
+    "runs": 0,
     "merged": 0,
     "escalated": 0,
     "automation_rate": 0,
     "human_interactions_per_pr": null,
     "revert_rate": 0,
-    "spend_usd": 17.86,
+    "spend_usd": 0,
     "cycle_time_p50_sec": 0,
     "cycle_time_p90_sec": 0,
-    "by_pipeline": {
-      "product_work": {
-        "runs": 4,
-        "merged": 0,
-        "spend_usd": 16.24,
-        "revert_rate": 0
-      },
-      "hardening": {
-        "runs": 3,
-        "merged": 0,
-        "spend_usd": 1.63,
-        "revert_rate": 0
-      }
-    }
+    "by_pipeline": {}
   },
   "recent_runs": [
     "run_01M80CAPX8XVXDHCECJ4E3KKMJ",
